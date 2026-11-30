@@ -1,0 +1,7 @@
+streamlit>=1.45,<2
+pandas>=2.2,<4
+numpy>=1.26,<3
+scikit-learn>=1.5,<2
+python-docx>=1.1,<2
+Pillow>=10,<14
+altair>=5,<7
